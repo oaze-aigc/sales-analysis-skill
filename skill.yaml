@@ -1,0 +1,6 @@
+name: "sales_analysis"
+title: "Sales Analysis"
+description: "触发词「帮我分析销售数据」。销售数据分析：GMV/净收入/退款口径、客单价、转化漏斗、复购与 RFM、品类与渠道结构、量价拆解，同比环比与异常归因，不编造数据、口径先行。Analyze sales data with explicit metric definitions: revenue, AOV, funnel, repeat purchase, RFM and price-volume decomposition."
+category: "Data analysis"
+include_in_prompt: true
+version: "0.1.0"
